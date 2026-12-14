@@ -141,22 +141,17 @@ Model evaluation and practical applications.
 
 <div align="center">
 
-<a href="https://github.com/codexsusheel#contribution-activity">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codexsusheel&bg_color=101010&color=E8E8E8&line=FF793E&point=FFFFFF&area=true&area_color=D95C28&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Recent GitHub contribution activity"/>
+<a href="https://github.com/codexsusheel">
+<img width="100%" src="https://gitshine.com/graph?username=codexsusheel&bg_color=101010&color=E8E8E8&line=FF793E&point=FFFFFF&area=true&area_color=D95C28&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity"/>
 </a>
 
-<sub>Recent activity provided by GitHub Readme Activity Graph.</sub>
-
-<br/>
-
-[View native GitHub contributions](https://github.com/codexsusheel#contribution-activity)
+[View all contributions](https://github.com/codexsusheel#contribution-activity)
 
 </div>
 
 <br/>
 
 ---
-
 <!-- CONNECT -->
 
 <sub>06 / GET IN TOUCH</sub>
