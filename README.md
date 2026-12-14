@@ -1,38 +1,13 @@
 
-<!-- HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF421C,50:E8732C,100:310B12&height=12" alt="Header accent"/>
-
-<table>
-<tr>
-<td width="70%" valign="middle">
-
-<sub>CODEXSUSHEEL.</sub>
-
-### Hey, I'm
-
-# Susheel Kumar.
-
-Computer Science undergraduate exploring software engineering, backend development and applied machine learning.
-
-**Curiosity, consistency and code.**
-
-<a href="https://github.com/codexsusheel?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_my_work-EF6025?style=for-the-badge&logoColor=white" alt="Explore my work"/>
-</a>
-
-</td>
-<td width="30%" align="center" valign="middle">
-
-<img src="https://github.com/codexsusheel.png" width="200" alt="Susheel Kumar's GitHub avatar"/>
-
-</td>
-</tr>
-</table>
+<!-- HERO -->
 
 <div align="center">
 
-<sub>SOFTWARE DEVELOPMENT &nbsp; / &nbsp; BACKEND DEVELOPMENT &nbsp; / &nbsp; APPLIED ML</sub>
+<img src="./assets/hero.svg" width="100%" alt="Susheel Kumar"/>
+
+<br/>
+
+[![Explore my work](https://img.shields.io/badge/Explore_my_work-EF6025?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codexsusheel?tab=repositories)
 
 </div>
 
@@ -40,23 +15,21 @@ Computer Science undergraduate exploring software engineering, backend developme
 
 <!-- ABOUT -->
 
----
-
 <sub>01 / BEHIND THE CODE</sub>
 
 # Turning curiosity into meaningful solutions.
 
-I'm a Computer Science undergraduate at **KMIT**, interested in building practical software and understanding the systems behind it.
+I'm a Computer Science undergraduate at **KMIT**, exploring software engineering, backend development and applied machine learning.
 
-I enjoy exploring the intersection of technology, data and design, translating ideas into functional applications while strengthening my technical fundamentals.
+I enjoy understanding the systems behind software and translating ideas into practical applications.
 
 I believe in learning by building, improving through iteration and staying curious.
 
 <br/>
 
-<!-- TECH STACK -->
-
 ---
+
+<!-- TECH STACK -->
 
 <sub>02 / THE TOOLKIT</sub>
 
@@ -89,45 +62,33 @@ I believe in learning by building, improving through iteration and staying curio
 
 <br/>
 
-<!-- PROJECTS -->
-
 ---
+
+<!-- PROJECTS -->
 
 <sub>03 / SELECTED WORK</sub>
 
 # Ideas made tangible.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10291F,50:365B40,100:8B9F71&height=160&text=Crop%20Advisor.&fontSize=32&fontColor=F5F1E7&fontAlignY=35&desc=Data-driven%20agriculture&descSize=13&descAlignY=57" alt="Crop Advisor"/>
+<img src="./assets/crop-advisor.svg" width="100%" alt="Crop Advisor project artwork"/>
 
 <sub>01 / APPLIED MACHINE LEARNING</sub>
 
 ### Crop Advisor
 
-An agricultural decision-support system that combines machine learning with soil and environmental data to provide practical crop recommendations.
+An agricultural decision-support system combining machine learning with soil and environmental data to provide practical crop recommendations.
 
-**Key features**
-
-- Crop recommendation
-- Land suitability analysis
-- Model confidence
-- Out-of-range detection
-- Fertilizer planning
+**Key features:** Crop recommendation, land suitability analysis, model confidence, out-of-range detection and fertilizer planning.
 
 `Python` `FastAPI` `MySQL` `Scikit-learn`
 
 <sub>Academic team project / SDC-1</sub>
 
-<!-- Add Crop Advisor repository link here -->
+<br/><br/>
 
-</td>
-
-<td width="50%" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:333333,100:686868&height=160&text=Gesture%20Meme.&fontSize=32&fontColor=F5F5F5&fontAlignY=35&desc=An%20interactive%20experiment&descSize=13&descAlignY=57" alt="Gesture Meme"/>
+<a href="https://github.com/codexsusheel/gesture-meme-app">
+<img src="./assets/gesture-meme.svg" width="100%" alt="Gesture Meme project artwork"/>
+</a>
 
 <sub>02 / EXPERIMENTAL BUILD</sub>
 
@@ -135,13 +96,9 @@ An agricultural decision-support system that combines machine learning with soil
 
 An AI-assisted experimental application exploring real-time hand gesture recognition and interactive visual reactions.
 
-Built to explore how computer vision can enable creative and engaging interactions.
-
 [View repository](https://github.com/codexsusheel/gesture-meme-app)
 
-</td>
-</tr>
-</table>
+<br/>
 
 <div align="right">
 
@@ -151,27 +108,34 @@ Built to explore how computer vision can enable creative and engaging interactio
 
 <br/>
 
-<!-- CURRENT FOCUS -->
-
 ---
+
+<!-- CURRENT FOCUS -->
 
 <sub>04 / CURRENT FOCUS</sub>
 
 # Learning with intention.
 
-|  | Area | Current focus |
-| :--- | :--- | :--- |
-| 01 | **Programming** | Java, OOP and problem solving |
-| 02 | **Computer Science** | Data structures and algorithms |
-| 03 | **Backend Development** | REST APIs and application architecture |
-| 04 | **Databases** | SQL and relational database design |
-| 05 | **Machine Learning** | Model evaluation and practical applications |
+**01 / Programming**  
+Java, object-oriented programming and problem solving.
+
+**02 / Computer Science**  
+Data structures and algorithms.
+
+**03 / Backend Development**  
+REST APIs and application architecture.
+
+**04 / Databases**  
+SQL and relational database design.
+
+**05 / Machine Learning**  
+Model evaluation and practical applications.
 
 <br/>
 
-<!-- CONTRIBUTION ACTIVITY -->
-
 ---
+
+<!-- CONTRIBUTION ACTIVITY -->
 
 <sub>05 / DEVELOPMENT ACTIVITY</sub>
 
@@ -179,42 +143,34 @@ Built to explore how computer vision can enable creative and engaging interactio
 
 <div align="center">
 
-<a href="https://github.com/codexsusheel">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codexsusheel&bg_color=101010&color=E8E8E8&line=FF793E&point=FFFFFF&area=true&area_color=D95C28&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity for codexsusheel"/>
+<a href="https://github.com/codexsusheel#contribution-activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codexsusheel&bg_color=101010&color=E8E8E8&line=FF793E&point=FFFFFF&area=true&area_color=D95C28&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Recent GitHub contribution activity"/>
 </a>
 
-<sub>Activity sourced from my GitHub profile.</sub>
+<sub>Recent activity provided by GitHub Readme Activity Graph.</sub>
+
+<br/>
+
+[View native GitHub contributions](https://github.com/codexsusheel#contribution-activity)
 
 </div>
 
 <br/>
 
-<!-- CONNECT -->
-
 ---
+
+<!-- CONNECT -->
 
 <sub>06 / GET IN TOUCH</sub>
 
 # Let's build something meaningful.
 
-I'm open to interesting conversations, collaborative projects, learning opportunities and connecting with people who enjoy building things.
+Open to interesting conversations, collaborative projects, learning opportunities and connecting with people who enjoy building things.
 
-<a href="https://github.com/codexsusheel">
-<img src="https://img.shields.io/badge/Connect_on_GitHub-EF6025?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<!-- Add LinkedIn and email links here -->
+[![GitHub](https://img.shields.io/badge/Connect_on_GitHub-EF6025?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codexsusheel)
 
 <br/><br/>
 
 <!-- FOOTER -->
 
-<div align="center">
-
-<sub>C U R I O S I T Y &nbsp; / &nbsp; C O N S I S T E N C Y &nbsp; / &nbsp; C R E A T I V I T Y</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF421C,50:E8732C,100:310B12&height=6" alt="Footer accent"/>
-
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Curiosity, consistency and creativity"/>
