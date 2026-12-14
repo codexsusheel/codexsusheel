@@ -64,52 +64,50 @@ I believe in learning by building, improving through iteration and staying curio
 
 ---
 
+
 <!-- PROJECTS -->
 
 <sub>03 / SELECTED WORK</sub>
 
 # Ideas made tangible.
 
-<img src="./assets/crop-advisor.svg" width="100%" alt="Crop Advisor project artwork"/>
+<div align="center">
 
-<sub>01 / APPLIED MACHINE LEARNING</sub>
-
-### Crop Advisor
-
-An agricultural decision-support system combining machine learning with soil and environmental data to provide practical crop recommendations.
-
-**Key features:** Crop recommendation, land suitability analysis, model confidence, out-of-range detection and fertilizer planning.
-
-`Python` `FastAPI` `MySQL` `Scikit-learn`
-
-<sub>Academic team project / SDC-1</sub>
-
-<br/><br/>
-
-<a href="https://github.com/codexsusheel/gesture-meme-app">
-<img src="./assets/gesture-meme.svg" width="100%" alt="Gesture Meme project artwork"/>
-</a>
-
-<sub>02 / EXPERIMENTAL BUILD</sub>
-
-### Gesture Meme
-
-An AI-assisted experimental application exploring real-time hand gesture recognition and interactive visual reactions.
-
-[View repository](https://github.com/codexsusheel/gesture-meme-app)
-
-<br/>
-
-<div align="right">
-
-[Explore all repositories](https://github.com/codexsusheel?tab=repositories)
+<img src="./assets/crop-advisor.svg" width="47%" alt="Crop Advisor"/>
+&nbsp;
+<a href="https://github.com/codexsusheel/gesture-meme-app"><img src="./assets/gesture-meme.svg" width="47%" alt="Gesture Meme"/></a>
 
 </div>
 
 <br/>
 
----
+<sub>01 / APPLIED MACHINE LEARNING</sub>
 
+### Crop Advisor
+
+An agricultural decision-support system featuring crop recommendations, land suitability analysis, model confidence, out-of-range detection and fertilizer planning.
+
+`Python` `FastAPI` `MySQL` `Scikit-learn`
+
+<sub>Academic team project / SDC-1</sub>
+
+<br/>
+
+<sub>02 / EXPERIMENTAL BUILD</sub>
+
+### Gesture Meme
+
+An AI-assisted experiment exploring real-time hand gesture recognition and interactive visual reactions.
+
+[View repository](https://github.com/codexsusheel/gesture-meme-app)
+
+<br/>
+
+[Explore all repositories](https://github.com/codexsusheel?tab=repositories)
+
+<br/>
+
+---
 <!-- CURRENT FOCUS -->
 
 <sub>04 / CURRENT FOCUS</sub>
