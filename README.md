@@ -65,6 +65,7 @@ I believe in learning by building, improving through iteration and staying curio
 ---
 
 
+
 <!-- PROJECTS -->
 
 <sub>03 / SELECTED WORK</sub>
@@ -73,9 +74,13 @@ I believe in learning by building, improving through iteration and staying curio
 
 <div align="center">
 
+<a href="https://github.com/kodisushant/Crop-Recommendation-ML-Project">
 <img src="./assets/crop-advisor.svg" width="47%" alt="Crop Advisor"/>
+</a>
 &nbsp;
-<a href="https://github.com/codexsusheel/gesture-meme-app"><img src="./assets/gesture-meme.svg" width="47%" alt="Gesture Meme"/></a>
+<a href="https://github.com/codexsusheel/gesture-meme-app">
+<img src="./assets/gesture-meme.svg" width="47%" alt="Gesture Meme"/>
+</a>
 
 </div>
 
@@ -85,29 +90,43 @@ I believe in learning by building, improving through iteration and staying curio
 
 ### Crop Advisor
 
-An agricultural decision-support system featuring crop recommendations, land suitability analysis, model confidence, out-of-range detection and fertilizer planning.
+A web-based agricultural decision-support system that combines
+machine learning, soil analysis and environmental data to help
+farmers make informed decisions.
 
-`Python` `FastAPI` `MySQL` `Scikit-learn`
+**Key features**
 
-<sub>Academic team project / SDC-1</sub>
+- Intelligent crop recommendations across 22 crop varieties.
+- Land suitability analysis and out-of-range detection.
+- Model confidence and what-if analysis.
+- Fertilizer planning and groundwater monitoring.
+- MySQL-based farm advisory management.
+- District weather and government scheme integration.
+
+`Python` `FastAPI` `Scikit-learn` `MySQL` `REST API`
+
+<sub>Academic team project / SDC-1 / Team G1807</sub>
 
 <br/>
+
+[![View Repository](https://img.shields.io/badge/View_Repository-171717?style=for-the-badge&logo=github&logoColor=FF793E)](https://github.com/kodisushant/Crop-Recommendation-ML-Project)
+
+<br/><br/>
 
 <sub>02 / EXPERIMENTAL BUILD</sub>
 
 ### Gesture Meme
 
-An AI-assisted experiment exploring real-time hand gesture recognition and interactive visual reactions.
+An AI-assisted experimental application exploring real-time
+hand gesture recognition and interactive visual reactions.
 
-[View repository](https://github.com/codexsusheel/gesture-meme-app)
-
-<br/>
-
-[Explore all repositories](https://github.com/codexsusheel?tab=repositories)
+[![View Repository](https://img.shields.io/badge/View_Repository-171717?style=for-the-badge&logo=github&logoColor=FF793E)](https://github.com/codexsusheel/gesture-meme-app)
 
 <br/>
 
 ---
+
+
 <!-- CURRENT FOCUS -->
 
 <sub>04 / CURRENT FOCUS</sub>
